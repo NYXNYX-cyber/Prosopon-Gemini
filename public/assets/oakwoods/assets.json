@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "name": "oakwoods",
+    "author": "Brullov",
+    "version": "1.0.0",
+    "basePath": "assets/oakwoods",
+    "description": "Oak Woods asset pack – parallax backgrounds, character spritesheet, decorations, and tileset."
+  },
+
+  "images": {
+    "background": [
+      {
+        "key": "bg_layer_1",
+        "path": "background/background_layer_1.png",
+        "width": 320,
+        "height": 180,
+        "description": "Sky / farthest parallax layer"
+      },
+      {
+        "key": "bg_layer_2",
+        "path": "background/background_layer_2.png",
+        "width": 320,
+        "height": 180,
+        "description": "Mid-ground parallax layer (mountains/trees)"
+      },
+      {
+        "key": "bg_layer_3",
+        "path": "background/background_layer_3.png",
+        "width": 320,
+        "height": 180,
+        "description": "Foreground parallax layer (nearest trees)"
+      }
+    ],
+    "decorations": [
+      {
+        "key": "fence_1",
+        "path": "decorations/fence_1.png",
+        "width": 73,
+        "height": 19
+      },
+      {
+        "key": "fence_2",
+        "path": "decorations/fence_2.png",
+        "width": 72,
+        "height": 19
+      },
+      {
+        "key": "grass_1",
+        "path": "decorations/grass_1.png",
+        "width": 8,
+        "height": 3
+      },
+      {
+        "key": "grass_2",
+        "path": "decorations/grass_2.png",
+        "width": 10,
+        "height": 5
+      },
+      {
+        "key": "grass_3",
+        "path": "decorations/grass_3.png",
+        "width": 9,
+        "height": 4
+      },
+      {
+        "key": "lamp",
+        "path": "decorations/lamp.png",
+        "width": 23,
+        "height": 57
+      },
+      {
+        "key": "rock_1",
+        "path": "decorations/rock_1.png",
+        "width": 20,
+        "height": 11
+      },
+      {
+        "key": "rock_2",
+        "path": "decorations/rock_2.png",
+        "width": 27,
+        "height": 12
+      },
+      {
+        "key": "rock_3",
+        "path": "decorations/rock_3.png",
+        "width": 45,
+        "height": 18
+      },
+      {
+        "key": "shop",
+        "path": "decorations/shop.png",
+        "width": 118,
+        "height": 98,
+        "description": "Static shop building frame"
+      },
+      {
+        "key": "sign",
+        "path": "decorations/sign.png",
+        "width": 22,
+        "height": 31
+      }
+    ]
+  },
+
+  "spritesheets": {
+    "character": {
+      "key": "char_blue",
+      "path": "character/char_blue.png",
+      "imageWidth": 448,
+      "imageHeight": 392,
+      "frameWidth": 56,
+      "frameHeight": 56,
+      "columns": 8,
+      "rows": 7,
+      "totalFrames": 56,
+      "spacing": 0,
+      "margin": 0,
+      "description": "Blue knight character – 8×7 grid of 56×56 frames. Each row is a distinct animation.",
+      "animations": {
+        "idle": {
+          "row": 0,
+          "startFrame": 0,
+          "endFrame": 5,
+          "frameCount": 6,
+          "frameRate": 8,
+          "repeat": -1,
+          "description": "Standing idle"
+        },
+        "attack": {
+          "row": 1,
+          "startFrame": 8,
+          "endFrame": 13,
+          "frameCount": 6,
+          "frameRate": 12,
+          "repeat": 0,
+          "description": "Sword/weapon attack swing"
+        },
+        "run": {
+          "row": 2,
+          "startFrame": 16,
+          "endFrame": 23,
+          "frameCount": 8,
+          "frameRate": 10,
+          "repeat": -1,
+          "description": "Running cycle"
+        },
+        "roll": {
+          "row": 3,
+          "startFrame": 24,
+          "endFrame": 31,
+          "frameCount": 8,
+          "frameRate": 12,
+          "repeat": 0,
+          "description": "Rolling / dodge"
+        },
+        "push": {
+          "row": 4,
+          "startFrame": 32,
+          "endFrame": 39,
+          "frameCount": 8,
+          "frameRate": 10,
+          "repeat": -1,
+          "description": "Pushing an object"
+        },
+        "death": {
+          "row": 5,
+          "startFrame": 40,
+          "endFrame": 47,
+          "frameCount": 8,
+          "frameRate": 8,
+          "repeat": 0,
+          "description": "Death / knocked-out sequence"
+        },
+        "hit": {
+          "row": 6,
+          "startFrame": 48,
+          "endFrame": 51,
+          "frameCount": 4,
+          "frameRate": 8,
+          "repeat": 0,
+          "description": "Taking damage / hit reaction"
+        }
+      }
+    },
+    "shop_anim": {
+      "key": "shop_anim",
+      "path": "decorations/shop_anim.png",
+      "imageWidth": 708,
+      "imageHeight": 128,
+      "frameWidth": 118,
+      "frameHeight": 128,
+      "columns": 6,
+      "rows": 1,
+      "totalFrames": 6,
+      "spacing": 0,
+      "margin": 0,
+      "description": "Animated shop building with flickering lantern / NPC movement.",
+      "animations": {
+        "shop_idle": {
+          "row": 0,
+          "startFrame": 0,
+          "endFrame": 5,
+          "frameCount": 6,
+          "frameRate": 6,
+          "repeat": -1,
+          "description": "Shop ambient animation loop"
+        }
+      }
+    }
+  },
+
+  "tilesets": {
+    "oak_woods_tileset": {
+      "key": "oak_woods_tileset",
+      "path": "oak_woods_tileset.png",
+      "imageWidth": 504,
+      "imageHeight": 360,
+      "tileWidth": 24,
+      "tileHeight": 24,
+      "columns": 21,
+      "rows": 15,
+      "spacing": 0,
+      "margin": 0,
+      "description": "Main platform tileset – stone, dirt, and wooden platform tiles (24×24 per tile)."
+    }
+  },
+
+  "phaserLoader": {
+    "_comment": "Copy-paste helper: Phaser preload() snippets for each asset type.",
+    "example": {
+      "images": "this.load.image(entry.key, `${basePath}/${entry.path}`);",
+      "spritesheets": "this.load.spritesheet(sheet.key, `${basePath}/${sheet.path}`, { frameWidth: sheet.frameWidth, frameHeight: sheet.frameHeight, spacing: sheet.spacing, margin: sheet.margin });",
+      "tilesets": "this.load.image(tileset.key, `${basePath}/${tileset.path}`);",
+      "animations": "this.anims.create({ key: animKey, frames: this.anims.generateFrameNumbers(sheet.key, { start: anim.startFrame, end: anim.endFrame }), frameRate: anim.frameRate, repeat: anim.repeat });"
+    }
+  }
+}
